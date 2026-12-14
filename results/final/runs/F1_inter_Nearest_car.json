@@ -1,0 +1,19 @@
+{
+ "job": {
+  "exp": "F1",
+  "scenario": "inter",
+  "method": "Nearest car",
+  "tests": 20,
+  "robust": false
+ },
+ "metrics": {
+  "mean": 11.705501114766282,
+  "p95": 34.825,
+  "max": 60.25,
+  "jain": 0.5380545742918565,
+  "n": 363.95,
+  "long": 0.09289775811122264,
+  "reassign": 0.0
+ },
+ "seconds": 0.387617826461792
+}
